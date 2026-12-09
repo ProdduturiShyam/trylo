@@ -1,0 +1,31 @@
+{
+  "name": "truefit-backend",
+  "version": "1.0.0",
+  "description": "TrueFit AI Virtual Try-On Express REST API Backend",
+  "main": "server.js",
+  "scripts": {
+    "predev": "npx --yes kill-port 5000",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "virtual-tryon",
+    "express",
+    "ai-fitting",
+    "node"
+  ],
+  "author": "TrueFit Team",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^2.21.0",
+    "@gradio/client": "^2.5.1",
+    "@supabase/supabase-js": "^2.116.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.19.2",
+    "multer": "^1.4.5-lts.1",
+    "replicate": "^1.4.0",
+    "resend": "^6.25.0",
+    "sharp": "^0.35.4"
+  }
+}

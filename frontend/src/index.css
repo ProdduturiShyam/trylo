@@ -1,0 +1,70 @@
+/* FILE: frontend/src/index.css */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#FAF8F5] text-[#1A1817] font-sans antialiased min-h-screen overflow-x-hidden;
+    font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  h1, h2, h3, .font-serif-fashion {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Light Fashion Luxury Panels & Cards */
+.glass-panel {
+  @apply bg-white/90 backdrop-blur-xl border border-[#E8E2D5] shadow-[0_8px_30px_rgb(0,0,0,0.04)] text-[#1A1817];
+}
+
+.glass-card {
+  @apply bg-white border border-[#E8E2D5] transition-all duration-300 hover:border-[#C59B27]/60 hover:shadow-[0_12px_40px_rgba(0,0,0,0.06)] text-[#1A1817];
+}
+
+.fashion-card {
+  @apply bg-[#FAF7F2] border border-[#E8E2D5] rounded-3xl p-6 transition-all duration-300;
+}
+
+/* Floating Animations */
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(1deg); }
+}
+
+@keyframes float-reverse {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(8px) rotate(-1deg); }
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) scale(1); }
+  50% { transform: translateY(-6px) scale(1.02); }
+}
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.3; transform: scale(1); }
+  50% { opacity: 0.7; transform: scale(1.05); }
+}
+
+.animate-float { animation: float 4.5s ease-in-out infinite; }
+.animate-float-reverse { animation: float-reverse 5s ease-in-out infinite; }
+.animate-float-slow { animation: float-slow 5.5s ease-in-out infinite; }
+.animate-glow-pulse { animation: glow-pulse 4s ease-in-out infinite; }
+
+/* Custom Light Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF8F5;
+}
+::-webkit-scrollbar-thumb {
+  background: #D8D0C0;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B8B0A0;
+}
